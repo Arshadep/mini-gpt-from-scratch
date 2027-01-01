@@ -27,7 +27,7 @@ for step in range(10):
     rows_for_the_string=embeding_table[string_encoded]
 
     print('dogs_row',np.round(dog_row,2))
-    print('bite_row',np.round(bite_gitrow,2))
+    print('bite_row',np.round(bite_row,2))
     print('man_row',np.round(man_row,2))
     print ('sentence rows table\n',rows_for_the_string)
     flip_table=rows_for_the_string.T
